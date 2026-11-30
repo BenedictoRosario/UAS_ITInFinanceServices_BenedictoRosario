@@ -1,0 +1,19 @@
+# Rahasia lokal: dibuat otomatis, jangan pernah di-commit
+.env
+
+# Data dan database hasil generate (bisa dibuat ulang dengan seed 42)
+data/
+output/
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

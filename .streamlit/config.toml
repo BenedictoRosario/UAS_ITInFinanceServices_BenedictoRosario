@@ -1,0 +1,50 @@
+# Tema Verika: nilai diambil dari token design system Verika (tokens.json, tema terang)
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"              # primary: tombol utama, tautan, fokus
+backgroundColor = "#F5F7FA"           # bg: kanvas halaman
+secondaryBackgroundColor = "#F2F4F7"  # surface-2: kolom input, bagian dalam kartu
+textColor = "#0B1324"                 # text (kontras 17:1 di atas bg)
+font = "Inter, 'Segoe UI', system-ui, sans-serif"
+codeFont = "ui-monospace, 'Cascadia Mono', Consolas, monospace"
+baseFontSize = 15
+baseRadius = "12px"                   # radius-md
+borderColor = "#E4E7EC"               # border
+showWidgetBorder = true
+linkColor = "#1D4ED8"
+
+# Inter disajikan dari ui/static (offline, lisensi OFL)
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/Inter-400.woff2"
+weight = 400
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/Inter-500.woff2"
+weight = 500
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/Inter-600.woff2"
+weight = 600
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/Inter-700.woff2"
+weight = 700
+
+[theme.sidebar]
+backgroundColor = "#0B1F3A"           # brand-900
+secondaryBackgroundColor = "#14325C"  # brand-700
+textColor = "#FFFFFF"                 # on-brand
+primaryColor = "#9DB6FF"
+borderColor = "#14325C"
+
+[server]
+headless = true          # jangan menanyakan email di terminal; browser dibuka oleh run.py
+runOnSave = false
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false # tidak mengirim statistik ke luar (offline, privasi)
+
+[client]
+toolbarMode = "minimal"
